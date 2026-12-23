@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex"><title>Bank letter check - synthetic test page</title>
+<style>body{font:16px/1.5 system-ui,sans-serif;max-width:640px;margin:40px auto;padding:0 16px;color:#1b1f24}
+.note{background:#fff4ce;border:1px solid #e0c96a;padding:8px 12px}dt{color:#57606a;font-size:14px;margin-top:14px}dd{margin:0;font-weight:600}</style></head>
+<body><h1>Bank letter check</h1><p class="note">SYNTHETIC TEST DATA - not a real bank or a real verification service</p><div id="record"></div>
+<p>All data on this page is invented for a software test. It does not describe a real person, bank or account.</p>
+<script>
+const DATA = {
+ "valid": [
+  [
+   "Account holder",
+   "DESRIN, SAMIRA TOLVANE"
+  ],
+  [
+   "Bank",
+   "Norvale Demo Bank"
+  ],
+  [
+   "Account number",
+   "1029384756012345"
+  ],
+  [
+   "IBAN",
+   "AE949991029384756012345"
+  ],
+  [
+   "Account status",
+   "Active"
+  ]
+ ],
+ "spaced": [
+  [
+   "Account holder",
+   "DESRIN, SAMIRA TOLVANE"
+  ],
+  [
+   "Bank",
+   "Norvale Demo Bank"
+  ],
+  [
+   "Account number",
+   "1029384756012345"
+  ],
+  [
+   "IBAN",
+   "AE94 9991 0293 8475 6012 345"
+  ],
+  [
+   "Account status",
+   "Active"
+  ]
+ ],
+ "forged": [
+  [
+   "Account holder",
+   "KELMAR, JORIN ADAIR"
+  ],
+  [
+   "Bank",
+   "Norvale Demo Bank"
+  ],
+  [
+   "Account number",
+   "1029384756012345"
+  ],
+  [
+   "IBAN",
+   "AE039995647382910654321"
+  ],
+  [
+   "Account status",
+   "Active"
+  ]
+ ],
+ "none": null
+};
+function show() {
+  const key = location.hash.slice(1), box = document.getElementById("record");
+  const rows = Object.hasOwn(DATA, key) ? DATA[key] : null;
+  box.replaceChildren();
+  const add = (tag, text, to) => { const e = document.createElement(tag); e.textContent = text; to.append(e); return e; };
+  if (!rows) { add("h2", "No record found", box); return; }
+  add("h2", "Record found", box);
+  const list = add("dl", "", box);
+  for (const [label, value] of rows) { add("dt", label, list); add("dd", value, list); }
+}
+addEventListener("hashchange", show); show();
+</script></body></html>
