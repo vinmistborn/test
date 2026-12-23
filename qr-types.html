@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex"><title>Record check - synthetic test page</title>
+<style>body{font:16px/1.5 system-ui,sans-serif;max-width:640px;margin:40px auto;padding:0 16px;color:#1b1f24}
+.note{background:#fff4ce;border:1px solid #e0c96a;padding:8px 12px}dt{color:#57606a;font-size:14px;margin-top:14px}dd{margin:0;font-weight:600}</style></head>
+<body><h1>Record check</h1><p class="note">SYNTHETIC TEST DATA - not a real authority or a real verification service</p><div id="record"></div>
+<p>All data on this page is invented for a software test. It does not describe a real person, authority or record.</p>
+<script>
+const DATA = {
+ "degree-same": [
+  [
+   "Institution",
+   "University of Port Ellery"
+  ],
+  [
+   "Country",
+   "NORVALE"
+  ],
+  [
+   "Graduate",
+   "ASTRAND, LIORA FENNICK"
+  ],
+  [
+   "Award",
+   "DOCTOR OF PHILOSOPHY"
+  ],
+  [
+   "Specialisation",
+   "MARINE ENGINEERING"
+  ],
+  [
+   "Final average",
+   "3.62"
+  ],
+  [
+   "Studies began",
+   "4 September 2017"
+  ],
+  [
+   "Awarded on",
+   "30 June 2021"
+  ]
+ ],
+ "degree-changed": [
+  [
+   "Institution",
+   "University of Port Ellery"
+  ],
+  [
+   "Country",
+   "NORVALE"
+  ],
+  [
+   "Graduate",
+   "ASTRAND, LIORA FENNICK"
+  ],
+  [
+   "Award",
+   "DOCTOR OF PHILOSOPHY"
+  ],
+  [
+   "Specialisation",
+   "COMPARATIVE LITERATURE"
+  ],
+  [
+   "Final average",
+   "3.62"
+  ],
+  [
+   "Studies began",
+   "4 September 2017"
+  ],
+  [
+   "Awarded on",
+   "30 June 2021"
+  ]
+ ],
+ "degree-other-person": [
+  [
+   "Institution",
+   "University of Port Ellery"
+  ],
+  [
+   "Country",
+   "NORVALE"
+  ],
+  [
+   "Graduate",
+   "PELLMORE, DARIA SENNE"
+  ],
+  [
+   "Award",
+   "DOCTOR OF PHILOSOPHY"
+  ],
+  [
+   "Specialisation",
+   "MARINE ENGINEERING"
+  ],
+  [
+   "Final average",
+   "3.62"
+  ],
+  [
+   "Studies began",
+   "4 September 2017"
+  ],
+  [
+   "Awarded on",
+   "30 June 2021"
+  ]
+ ],
+ "degree-no-record": null,
+ "diploma-same": [
+  [
+   "Awarding body",
+   "Ellery College of Applied Arts"
+  ],
+  [
+   "Country",
+   "NORVALE"
+  ],
+  [
+   "Holder",
+   "DROSTAN, CORVIN HALE"
+  ],
+  [
+   "Qualification",
+   "HIGHER DIPLOMA"
+  ],
+  [
+   "Subject",
+   "GRAPHIC PRODUCTION"
+  ],
+  [
+   "Average",
+   "3.18"
+  ],
+  [
+   "Started",
+   "11 January 2018"
+  ],
+  [
+   "Given on",
+   "20 December 2019"
+  ]
+ ],
+ "diploma-changed": [
+  [
+   "Awarding body",
+   "Ellery College of Applied Arts"
+  ],
+  [
+   "Country",
+   "NORVALE"
+  ],
+  [
+   "Holder",
+   "DROSTAN, CORVIN HALE"
+  ],
+  [
+   "Qualification",
+   "HIGHER DIPLOMA"
+  ],
+  [
+   "Subject",
+   "GRAPHIC PRODUCTION"
+  ],
+  [
+   "Average",
+   "3.18"
+  ],
+  [
+   "Started",
+   "11 January 2018"
+  ],
+  [
+   "Given on",
+   "20 December 2022"
+  ]
+ ],
+ "diploma-other-person": [
+  [
+   "Awarding body",
+   "Ellery College of Applied Arts"
+  ],
+  [
+   "Country",
+   "NORVALE"
+  ],
+  [
+   "Holder",
+   "PELLMORE, DARIA SENNE"
+  ],
+  [
+   "Qualification",
+   "HIGHER DIPLOMA"
+  ],
+  [
+   "Subject",
+   "GRAPHIC PRODUCTION"
+  ],
+  [
+   "Average",
+   "3.18"
+  ],
+  [
+   "Started",
+   "11 January 2018"
+  ],
+  [
+   "Given on",
+   "20 December 2019"
+  ]
+ ],
+ "diploma-no-record": null,
+ "transcript-same": [
+  [
+   "School",
+   "Ellery Bay Secondary School"
+  ],
+  [
+   "Country",
+   "NORVALE"
+  ],
+  [
+   "Student",
+   "TARRANT, NERYS OLWEN"
+  ],
+  [
+   "Certificate",
+   "SECONDARY SCHOOL CERTIFICATE"
+  ],
+  [
+   "Track",
+   "ADVANCED SCIENCE"
+  ],
+  [
+   "Joined",
+   "2 September 2022"
+  ],
+  [
+   "Finished",
+   "27 June 2025"
+  ],
+  [
+   "Overall result",
+   "90.33"
+  ]
+ ],
+ "transcript-changed": [
+  [
+   "School",
+   "Ellery Bay Secondary School"
+  ],
+  [
+   "Country",
+   "NORVALE"
+  ],
+  [
+   "Student",
+   "TARRANT, NERYS OLWEN"
+  ],
+  [
+   "Certificate",
+   "SECONDARY SCHOOL CERTIFICATE"
+  ],
+  [
+   "Track",
+   "ADVANCED SCIENCE"
+  ],
+  [
+   "Joined",
+   "2 September 2022"
+  ],
+  [
+   "Finished",
+   "27 June 2025"
+  ],
+  [
+   "Overall result",
+   "61.40"
+  ]
+ ],
+ "transcript-other-person": [
+  [
+   "School",
+   "Ellery Bay Secondary School"
+  ],
+  [
+   "Country",
+   "NORVALE"
+  ],
+  [
+   "Student",
+   "PELLMORE, DARIA SENNE"
+  ],
+  [
+   "Certificate",
+   "SECONDARY SCHOOL CERTIFICATE"
+  ],
+  [
+   "Track",
+   "ADVANCED SCIENCE"
+  ],
+  [
+   "Joined",
+   "2 September 2022"
+  ],
+  [
+   "Finished",
+   "27 June 2025"
+  ],
+  [
+   "Overall result",
+   "90.33"
+  ]
+ ],
+ "transcript-no-record": null,
+ "closure-same": [
+  [
+   "Bank",
+   "Norvale Demo Bank"
+  ],
+  [
+   "Customer",
+   "DESRIN, SAMIRA TOLVANE"
+  ],
+  [
+   "Account no.",
+   "2093847561029384"
+  ],
+  [
+   "IBAN",
+   "AE619992093847561029384"
+  ],
+  [
+   "Closed on",
+   "8 December 2026"
+  ]
+ ],
+ "closure-changed": [
+  [
+   "Bank",
+   "Norvale Demo Bank"
+  ],
+  [
+   "Customer",
+   "DESRIN, SAMIRA TOLVANE"
+  ],
+  [
+   "Account no.",
+   "2093847561029384"
+  ],
+  [
+   "IBAN",
+   "AE619992093847561029384"
+  ],
+  [
+   "Closed on",
+   "3 February 2026"
+  ]
+ ],
+ "closure-other-person": [
+  [
+   "Bank",
+   "Norvale Demo Bank"
+  ],
+  [
+   "Customer",
+   "KELMAR, JORIN ADAIR"
+  ],
+  [
+   "Account no.",
+   "2093847561029384"
+  ],
+  [
+   "IBAN",
+   "AE619992093847561029384"
+  ],
+  [
+   "Closed on",
+   "8 December 2026"
+  ]
+ ],
+ "closure-no-record": null
+};
+function show() {
+  const key = location.hash.slice(1), box = document.getElementById("record");
+  const rows = Object.hasOwn(DATA, key) ? DATA[key] : null;
+  box.replaceChildren();
+  const add = (tag, text, to) => { const e = document.createElement(tag); e.textContent = text; to.append(e); return e; };
+  if (!rows) { add("h2", "No record found", box); return; }
+  add("h2", "Record found", box);
+  const list = add("dl", "", box);
+  for (const [label, value] of rows) { add("dt", label, list); add("dd", value, list); }
+}
+addEventListener("hashchange", show); show();
+</script></body></html>
